@@ -1,12 +1,12 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Magdy;Hend;;;
-FN:Hend Magdy
+N:Abd Alazim;Ahmed;;;
+FN:Ahmed Abd Alazim
 ORG:National Navigation Co.
-TITLE:Specialist - Administration Department
-TEL;TYPE=WORK,VOICE:+20224560541
+TITLE:Superior Accountant - Company RepresentativeTEL;
+TYPE=WORK,VOICE:+20224560541
 TEL;TYPE=CELL,VOICE:+201223123616
-EMAIL:hmagdy@nnc.com.eg
+EMAIL:aawad@nnc.com.eg
 URL:https://www.nnc.com.eg
 ADR;TYPE=WORK:;;4 El Hegaz St.;Heliopolis;Cairo;;Egypt
 END:VCARD
